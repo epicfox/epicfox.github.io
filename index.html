@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f7f2">
+  <meta name="theme-color" content="#050d1e">
   <meta name="description" content="Epicfox is an independent app development studio building thoughtful software for everyday life, and home to The Brazen Sea.">
   <meta property="og:title" content="Epicfox — Independent app development">
   <meta property="og:description" content="Thoughtful software for everyday life. Independent apps and creative projects.">
@@ -11,29 +11,29 @@
   <meta property="og:type" content="website">
   <title>Epicfox — Independent app development</title>
   <link rel="canonical" href="https://epicfox.com/">
+  <link rel="icon" href="/assets/epicfox-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body class="studio">
 <a class="skip" href="#main">Skip to content</a>
 <header class="studio-header wrap">
-  <a class="wordmark" href="/" aria-label="Epicfox home">epic<span>fox</span><i aria-hidden="true"></i></a>
-  <nav aria-label="Main navigation"><a href="#apps">Apps</a><a href="/thebrazensea/">The Brazen Sea</a><a href="mailto:contact@epicfox.com">Contact</a></nav>
+  <a class="studio-brand" href="/" aria-label="Epicfox home"><img src="/assets/epicfox-emblem.svg" alt="" width="64" height="38"><span>EPICFOX</span></a>
+  <nav aria-label="Main navigation"><a href="#apps">Apps</a><a href="/thebrazensea/">The Brazen Sea</a><a class="nav-contact" href="mailto:contact@epicfox.com">Contact</a></nav>
 </header>
 <main id="main">
-  <section class="studio-hero wrap">
+  <section class="studio-hero wrap" aria-labelledby="studio-title">
     <div class="hero-copy">
       <p class="eyebrow">Independent app development studio</p>
-      <h1>Good software.<br> <em>Everyday life.</em></h1>
+      <h1 id="studio-title">Everyday software.<em>A little more wonder.</em></h1>
       <p>We build thoughtful, native apps that make the things you do every day a little simpler, more personal, and more enjoyable.</p>
       <a class="button primary" href="#apps">Explore our apps <span aria-hidden="true">↓</span></a>
     </div>
-    <div class="studio-art" aria-hidden="true">
-      <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-ring ring-three"></div>
-      <div class="art-mark"><span></span><span></span><span></span></div>
+    <div class="studio-art">
+      <img src="/assets/epicfox-logo.svg" alt="Epicfox — a majestic ice-blue fox standing on a glowing arc above the Epicfox wordmark" width="1170" height="880" fetchpriority="high">
     </div>
   </section>
-  <section class="apps-section wrap" id="apps">
-    <div class="section-heading"><div><p class="eyebrow">In development</p><h2>Our upcoming apps</h2></div><p>Designed for the Apple ecosystem, with an emphasis on simplicity and ownership of your own data.</p></div>
+  <section class="apps-section wrap" id="apps" aria-labelledby="apps-title">
+    <div class="section-heading"><div><p class="eyebrow">In development</p><h2 id="apps-title">Our upcoming apps</h2></div><p>Designed for the Apple ecosystem, with an emphasis on simplicity and ownership of your own data.</p></div>
     <div class="app-grid">
       <article class="app-card notes">
         <div class="app-icon notes-icon" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -62,10 +62,13 @@
     </div>
   </section>
   <section class="music-feature wrap" aria-labelledby="music-heading">
-    <div class="feature-image"><img src="/assets/band-hero.webp" width="1600" height="900" alt="The five fictional musicians of The Brazen Sea against a stormy sea"></div>
+    <div class="feature-image"><img src="/assets/band-hero.webp" width="1599" height="900" loading="lazy" alt="The five fictional musicians of The Brazen Sea against a stormy sea"></div>
     <div class="feature-copy"><p class="eyebrow">Beyond software</p><h2 id="music-heading">The Brazen Sea</h2><p>Biblical poetry meets the power and imagination of classic rock. An AI-assisted music project with five fictional musicians, original songs, and cinematic visual storytelling.</p><a class="button outline-light" href="/thebrazensea/">Discover the band <span aria-hidden="true">→</span></a></div>
   </section>
 </main>
-<footer class="studio-footer wrap"><a class="wordmark" href="/">epic<span>fox</span><i aria-hidden="true"></i></a><p>Independent software &amp; creative projects.</p><a href="mailto:contact@epicfox.com">contact@epicfox.com</a></footer>
+<footer class="studio-footer wrap">
+  <a class="studio-brand" href="/" aria-label="Epicfox home"><img src="/assets/epicfox-emblem.svg" width="56" height="34" alt=""><span>EPICFOX</span></a>
+  <p>Independent software &amp; creative projects.</p><a href="mailto:contact@epicfox.com">contact@epicfox.com</a>
+</footer>
 </body>
 </html>
