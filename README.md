@@ -9,4 +9,4 @@ Preview locally with `python3 -m http.server 8000` from the repository root.
 - `assets/site.css`: shared responsive visual styles.
 - `assets/*.webp`: optimized project-owned artwork.
 
-The music-video gallery distinguishes the released Silent Night visualizer from scenes in development. Update the featured release's watch link once the permanent YouTube watch URL is supplied, and add links to the debut album when published. No audio or unreleased videos are hosted by this repository. All band imagery and descriptions feature original fictional musicians.
+The music-video gallery distinguishes the released Silent Night visualizer from scenes in development. The featured release's watch link points to https://youtu.be/PNaJ-GKbc60. Add links to the debut album when published. No audio or unreleased videos are hosted by this repository. All band imagery and descriptions feature original fictional musicians.
