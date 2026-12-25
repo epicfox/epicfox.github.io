@@ -10,3 +10,6 @@ Preview locally with `python3 -m http.server 8000` from the repository root.
 - `assets/*.webp`: optimized project-owned artwork.
 
 The music-video gallery distinguishes the released Silent Night visualizer from scenes in development. The featured release's watch link points to https://youtu.be/PNaJ-GKbc60. Add links to the debut album when published. No audio or unreleased videos are hosted by this repository. All band imagery and descriptions feature original fictional musicians.
+
+
+The studio uses a midnight/ice-blue visual identity. The original vector logo and standalone emblem are in `assets/epicfox-logo.svg` and `assets/epicfox-emblem.svg`; keep them as SVGs. The simplified `assets/epicfox-favicon.svg` uses the same fox silhouette for small browser icons. The band retains its own bronze-and-gold branding.
